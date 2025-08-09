@@ -1,0 +1,194 @@
+/* Google Fonts & Reset */
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #e3e6ee 0%, #f7f8fa 100%);
+    color: #222;
+}
+.header {
+    text-align: center;
+    padding: 2rem 1rem 1rem 1rem;
+    background: linear-gradient(90deg, #4f6dff 0%, #7f9cf5 100%);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(79,109,255,0.08);
+}
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+}
+.subtitle {
+    font-size: 1.2rem;
+    color: #e3e6ee;
+    font-weight: 500;
+}
+.team-section {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+.team-toggle {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.team-toggle button {
+    background: #e3e6ee;
+    border: none;
+    padding: 0.7rem 2rem;
+    margin: 0 0.5rem;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+    color: #4f6dff;
+    box-shadow: 0 2px 8px rgba(79,109,255,0.07);
+}
+.team-toggle button.active {
+    background: linear-gradient(90deg, #4f6dff 0%, #7f9cf5 100%);
+    color: #fff;
+    box-shadow: 0 4px 18px rgba(79,109,255,0.13);
+}
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+@media (max-width: 900px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.team-card {
+    background: linear-gradient(135deg, #fff 60%, #e3e6ee 100%);
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(79,109,255,0.10);
+    padding: 2rem 1.2rem 1.5rem 1.2rem;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    position: relative;
+    border: 1px solid #e3e6ee;
+}
+.team-card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 8px 32px rgba(79,109,255,0.18);
+    background: linear-gradient(135deg, #e3e6ee 0%, #fff 100%);
+}
+.profile-img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 3px solid #7f9cf5;
+    box-shadow: 0 2px 8px rgba(79,109,255,0.10);
+}
+.team-card h3 {
+    margin: 0.5rem 0 0.2rem 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #2c3e90;
+}
+.team-card h4 {
+    margin: 0 0 0.7rem 0;
+    font-size: 1rem;
+    color: #4f6dff;
+    font-weight: 600;
+}
+.team-card p {
+    font-size: 0.98rem;
+    color: #555;
+    margin-bottom: 1.2rem;
+}
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+}
+.social-icon {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e3e6ee;
+    color: #4f6dff;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(79,109,255,0.07);
+}
+.social-icon:hover {
+    background: linear-gradient(90deg, #4f6dff 0%, #7f9cf5 100%);
+    color: #fff;
+    transform: scale(1.2);
+    box-shadow: 0 2px 8px rgba(79,109,255,0.18);
+}
+#scrollTopBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(135deg, #4f6dff 0%, #7f9cf5 100%);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 1.7rem;
+    box-shadow: 0 4px 18px rgba(79,109,255,0.13);
+    cursor: pointer;
+    display: none;
+    z-index: 100;
+    transition: background 0.2s, transform 0.2s;
+}
+#scrollTopBtn:hover {
+    background: #2c3e90;
+    transform: scale(1.1);
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 200;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: auto;
+    background: rgba(79,109,255,0.18);
+}
+.modal-content {
+    background: linear-gradient(135deg, #fff 60%, #e3e6ee 100%);
+    margin: 6% auto;
+    padding: 2rem 2.5rem;
+    border-radius: 18px;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 8px 32px rgba(79,109,255,0.13);
+    border: 1px solid #e3e6ee;
+}
+.close {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    font-size: 2rem;
+    color: #4f6dff;
+    cursor: pointer;
+    font-weight: 700;
+}
+.modal-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #7f9cf5;
+}

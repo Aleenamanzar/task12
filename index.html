@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet the Team</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Meet the Team</h1>
+        <p class="subtitle">The minds behind the mission</p>
+    </header>
+    <main>
+        <section class="team-section">
+            <div class="team-toggle">
+                <button id="internsBtn" class="active">Interns</button>
+                <button id="mentorsBtn">Mentors</button>
+            </div>
+            <div class="team-grid" id="teamGrid">
+                <!-- Team member cards will be injected by JS -->
+            </div>
+        </section>
+        <button id="scrollTopBtn" title="Scroll to top">↑</button>
+    </main>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            <img id="modalImg" src="" alt="Profile" class="modal-img">
+            <h2 id="modalName"></h2>
+            <h4 id="modalRole"></h4>
+            <p id="modalBio"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
